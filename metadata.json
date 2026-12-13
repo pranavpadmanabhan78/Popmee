@@ -1,0 +1,8 @@
+{
+  "name": "PopMee",
+  "description": "A pure, distraction-free full-viewport white screen with optional auto-hiding fullscreen and light controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
